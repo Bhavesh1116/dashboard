@@ -1,0 +1,10 @@
+# Ignore temporary uploaded datasets
+uploads/
+
+# Ignore compiled python files
+__pycache__/
+*.pyc
+
+# OS/System files
+.DS_Store
+Thumbs.db
